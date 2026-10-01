@@ -1,0 +1,5 @@
+__pycache__/
+# compiled example binaries and debugger leftovers
+examples/cpp/orders
+core.*
+__debug_bin*
