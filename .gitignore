@@ -3,3 +3,5 @@ __pycache__/
 examples/cpp/orders
 core.*
 __debug_bin*
+examples/windows/scores.exe
+examples/windows/scores.pdb
