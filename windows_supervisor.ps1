@@ -19,6 +19,8 @@ param([string] $listenHost, [int] $port, [string] $deployDirectory)
 
 begin {
     $ErrorActionPreference = 'Stop'
+    # An older server.py passes no deploy directory; fall back to its fixed location.
+    if (-not $deployDirectory) { $deployDirectory = 'C:\cocoon-dev\dap-mcp' }
     $ProgressPreference = 'SilentlyContinue'
 
     function Report([string] $message) {
